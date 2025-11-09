@@ -1,0 +1,195 @@
+:root{
+   --litegreen500: hsl(180, 47%, 52%);
+--Greencolor400:hsl(71, 73%, 54%);
+--whiteGray100: hsl(204, 43%, 93%);
+--Graycolor500: hsl(218, 22%, 67%);
+--litegreen400: hsl(179, 62%, 43%);
+}
+*,*::after,*::before{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+}
+body{
+  background: var(--whiteGray100);
+  font-family: "Karla", sans-serif;
+  font-weight: 300px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+h1,h2,h3,h5,h4,h6{
+  font-weight: 700px;
+  margin-bottom: 15px;
+}
+h6{
+  font-size: 25px;
+}
+p{
+  font-weight: 400px;
+  margin-bottom: 15px;
+  
+}
+img{
+  max-width: 100%; 
+  height: auto;
+}
+#main{
+  width: 1440px;
+  padding: 50px;
+  padding: 90px;
+}
+.chail{
+  background: #fff;
+  padding: 50px;
+  padding-bottom: 20px;
+  border-radius: 10px 10px 0 0;
+}
+.chail h2{
+  color: var(--litegreen500);
+  font-size: 32px;
+}
+.chail h6{
+  color: var(--Greencolor400);
+  font-size: 25px;
+}
+.chail p{
+  color: var(--Graycolor500);
+  font-size: 20px;
+  line-height: 30px;
+}
+#main_to_chail{
+  display: flex;
+ 
+
+  
+}
+.main_to_chail_card{
+  flex-basis: 50%;
+  background: var(--litegreen400);
+  padding: 50px;
+  border-radius: 0 0 0 10px;
+  color: var(--whiteGray100);
+ 
+ 
+} 
+.main_to_chail_card p.price{
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--whiteGray100);
+  margin-top: 20px;
+}
+.main_to_chail_card p span{
+  font-size: 20px;
+  color: var(--whiteGray100);
+  font-weight: 400;
+  position: relative;
+  top: -5px;
+}
+.main_to_chail_card p.price_text{
+  font-size: 20px;
+  color: var(--whiteGray100);
+  
+}
+.main_to_chail_card button{
+  background: var(--Greencolor400);
+  padding: 20px;
+  width: 100%;
+  border-radius: 10px;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  font-family: "Karla", sans-serif;
+  font-weight: 700;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.20);
+}
+.main_to_chail_card2{
+  flex-basis: 50%;
+  padding: 50px;
+  border-radius: 0 0 10px 0;
+  background: var(--litegreen500);
+  color: #fff;
+}
+.main_to_chail_card2 p{
+  color: var(--whiteGray100);
+  font-size: 20px;
+  line-height: 27px;
+}
+
+
+/* Responsive / Mobile */
+@media only screen and (max-width: 768px){
+  body{
+    align-items: flex-start;
+  }
+  #main{
+    width: 100%;
+    padding: 20px;
+    
+  }
+
+  .chail{
+    padding: 30px 20px 20px 20px;
+  }
+
+  .chail h2{
+    font-size: 25px;
+  }
+ h6{
+   font-size: 18px;
+ }
+
+.chail h6{
+    font-size: 18px;
+  }
+
+  .chail p{
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  #main_to_chail{
+    flex-direction: column;
+  }
+
+  .main_to_chail_card,
+  .main_to_chail_card2{
+    flex-basis: 100%;
+     /* সব কোণে রাউন্ড */
+    padding: 30px 20px;
+    border-radius: 0;
+   
+  }
+ .main_to_chail_card2{
+   border-radius: 0 0 10px 10px;
+ }
+
+  .main_to_chail_card p.price{
+    font-size: 28px;
+  }
+
+  .main_to_chail_card p span{
+    font-size: 15px;
+  }
+
+  .main_to_chail_card p.price_text{
+    font-size: 15px;
+  }
+
+  .main_to_chail_card button{
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  .main_to_chail_card2 p{
+    font-size: 15px;
+    line-height: 22px;
+  }
+}
+
